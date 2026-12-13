@@ -111,7 +111,7 @@ Self-hosted, no cloud. Talks to your own Home Assistant over its REST/WebSocket 
 ## Quick start
 
 ```bash
-git clone https://github.com/Gren-95/ha-relay-panel.git
+git clone https://github.com/Gren-95/jw-ha-relay-panel.git
 cd ha-relay-panel
 cp .env.example .env
 # edit .env: set HA_URL + HA_TOKEN — that's all

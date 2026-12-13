@@ -59,7 +59,7 @@ app.get('/api/config', (req, res) => res.json({
   version: process.env.GIT_SHA || 'dev',
   buildDate: process.env.BUILD_DATE || '',
   description: 'Wall-mounted relay control panel for Home Assistant',
-  repo: 'https://github.com/Gren-95/ha-relay-panel',
+  repo: 'https://github.com/Gren-95/jw-ha-relay-panel',
   license: 'MIT',
 }));
 
